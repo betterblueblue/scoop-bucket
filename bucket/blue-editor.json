@@ -6,7 +6,7 @@
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/betterblueblue/blue-editor/releases/download/v1.1.0/Blue-Editor-1.1.0-portable.exe#/Blue-Editor.exe#/Blue-Editor.exe",
+            "url": "https://github.com/betterblueblue/blue-editor/releases/download/v1.1.0/Blue-Editor-1.1.0-portable.exe#/Blue-Editor.exe",
             "hash": "4466c93654477e62ccbbfce102458a3358d955f74b31be3a6cae6fd82b089b54"
         }
     },
