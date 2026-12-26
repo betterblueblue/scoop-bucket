@@ -1,13 +1,13 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "1.11.0",
+    "version": "1.12.0",
     "description": "3.5MB 极轻、免费开源的本地所见即所得 Markdown 编辑器 (Tauri 2 + Rust + ProseMirror)",
     "homepage": "https://github.com/betterblueblue/blue-editor",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/betterblueblue/blue-editor/releases/download/v1.11.0/Blue-Editor-1.11.0-portable.exe#/Blue-Editor.exe",
-            "hash": "4ff7e90b2b4f208bccb2cecf5eb4148dd201cc039ac56290c4d48002e9811313"
+            "url": "https://github.com/betterblueblue/blue-editor/releases/download/v1.12.0/Blue-Editor-1.12.0-portable.exe#/Blue-Editor.exe",
+            "hash": "c678d6ee9aa27a8da68c0717859fbb2fa10df1607d0c58f8a81153088de6061c"
         }
     },
     "bin": "Blue-Editor.exe",
